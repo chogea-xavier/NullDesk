@@ -1,0 +1,6 @@
+{
+  "name": "NullDeck",
+  "description": "A fictional tactical hacking simulator featuring an interactive command terminal, live network topology map, packet sniffer, breach scanner, hex cipher puzzles, and mission contracts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

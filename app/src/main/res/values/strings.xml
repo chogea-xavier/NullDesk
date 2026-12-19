@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">NullDeck</string>
+    <string name="sim_badge">SIMULATION</string>
+    <string name="nav_ops">OPS</string>
+    <string name="nav_terminal">TERM</string>
+    <string name="nav_network">NET</string>
+    <string name="nav_tools">TOOLS</string>
+    <string name="nav_files">FILES</string>
+    <string name="cd_operator_avatar">Operator avatar</string>
+    <string name="cd_deck_hero">Tactical network visualization banner</string>
+    <string name="cd_clear_terminal">Clear terminal</string>
+    <string name="cd_send_command">Execute command</string>
+    <string name="cd_history_prev">Previous command</string>
+    <string name="cd_history_next">Next command</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_copy_output">Copy terminal output</string>
+    <string name="cd_settings">Simulator settings</string>
+    <string name="terminal_prompt_hint">Enter command (try help, scan, connect)</string>
+    <string name="disclaimer_footer">Fictional offline sandbox simulator — no real networks or systems are accessed.</string>
+</resources>
